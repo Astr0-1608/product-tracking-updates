@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v09.apk",
-  "notes": "Ab Blinkit, Instamart aur Zepto ke asli logo har jagah dikhenge — product list, live check, detail aur final hisaab me.",
-  "sha256": "9c4534159e080028653c509ee7f7acf4e28a31d793698f85de3b3b3533c36fbb",
-  "versionCode": 9,
-  "versionName": "0.9"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v10.apk",
+  "notes": "The full app is now in English \u2014 every screen, alert, report and setting.",
+  "sha256": "c9e697324e23bd488c8ce47ff9f7e13f81bcad5a5143fa72e280987fbbf2f0bd",
+  "versionCode": 10,
+  "versionName": "1.0"
 }

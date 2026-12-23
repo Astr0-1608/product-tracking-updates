@@ -1,2 +1,2 @@
 # Product Tracking Updates
-App update ke liye version.json aur APK. App khulte hi yahan se naya version check karta hai.
+version.json and APK for app updates. The app checks here for a new version on open.
