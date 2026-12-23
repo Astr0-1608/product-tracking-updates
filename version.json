@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v21.apk",
-  "notes": "Google sign-in crash fixed: the old in-app Google path that closed the app is removed. Google now opens safely and returns to the app. App opens on login, Google first button. Connect only for chosen stores.",
-  "sha256": "c15b46e2cc1dea743f359dce86528c18f443e1b6fe6311e8bf7898f3e4e4c8ca",
-  "versionCode": 21,
-  "versionName": "1.11"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v22.apk",
+  "notes": "Simpler and cleaner: more space, clear next step on dashboard, login first with Google first button. Google crash fixed. Connect only for chosen stores.",
+  "sha256": "431e4c05d6e426b5baafbdcc38a3f330f39273bca0f02408166e74ca62ca6940",
+  "versionCode": 22,
+  "versionName": "1.12"
 }
