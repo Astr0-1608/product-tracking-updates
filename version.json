@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v06.apk",
-  "notes": "Din ka final hisaab aa gaya hai — subah, dopahar aur raat ke check ka poora muqabla ek jagah. Product aur area khud jodo-hatao, setting save rahegi, report download aur bhejna bhi jud gaya hai."
+  "versionCode": 7,
+  "versionName": "0.7",
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v07.apk",
+  "notes": "Popup khulne par peeche wali screen ab scroll nahi hogi — har sheet me ye fix lag gaya hai. Sheet ke andar ka scroll waisa hi chalega."
 }
