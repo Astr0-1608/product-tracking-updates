@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v15.apk",
-  "notes": "Only Google sign-in (activation pending our side \u2014 app says so honestly), password sign up/sign in with Forgot password and show-password eye, LIVE badge removed, your list starts empty \u2014 only products you add are shown, agent live check with daily/monthly plan limits. Email codes are still test mode: no real email yet, test code shown in app.",
-  "sha256": "89fe31eb59b5931f502bc790a8f405c4606b57b2725d3bb6d6f8e73349e51974",
-  "versionCode": 15,
-  "versionName": "1.5"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v16.apk",
+  "notes": "Area and store limits by plan: Free 5 products, 1 area, 1 store; Starter Rs 4,999/month 10 products, 1 area, 3 stores; Growth/Pro suggested prices, 10 areas, all stores. 8 stores now: Blinkit, Instamart, Zepto, BigBasket, ApnaMart, Flipkart Minutes, JioMart, Amazon Fresh \u2014 checks run only on your chosen stores and areas. Google sign-in activation still pending our side (app says so honestly); email codes still test mode, no real email yet.",
+  "sha256": "3ff00d938172b8afbe61754a7f4b8ad532199ac98c71b27d6375459c5551514e",
+  "versionCode": 16,
+  "versionName": "1.6"
 }
