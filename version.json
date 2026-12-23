@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v05.apk",
-  "notes": "Ab har daam ke saath MRP aur kitne % OFF hai, wo bhi dikhega. Dashboard par Din ke 3 check dabane se aaj ke teeno check ka record khulega."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v06.apk",
+  "notes": "Din ka final hisaab aa gaya hai — subah, dopahar aur raat ke check ka poora muqabla ek jagah. Product aur area khud jodo-hatao, setting save rahegi, report download aur bhejna bhi jud gaya hai."
 }
