@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v17.apk",
-  "notes": "Free plan is now a 3-day trial: new account starts the trial, the app shows days left on dashboard, plans and profile. After 3 days new checks and live checks pause, old reports and records stay, and Starter (Rs 4,999/month) restarts checks. One trial per email. Google sign-in activation still pending our side; email codes still test mode.",
-  "sha256": "7d1c110092340ee1485ae9500259c20be486fcba339b8a25f3cc93c1fa27ffa0",
-  "versionCode": 17,
-  "versionName": "1.7"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v18.apk",
+  "notes": "Google sign-in now opens inside the app with your phone's Google accounts, no browser. Email codes go to your real email. Profile shows one clear account state. The server-waking message no longer covers the screen. Google sign-in is in testing, so only approved test accounts can use it until it is published; email and password sign-in work for everyone.",
+  "sha256": "eb6d22503dee8617662baa11823c9c6a41398f5de42b1240d7b7030b03b0e273",
+  "versionCode": 18,
+  "versionName": "1.8"
 }
