@@ -1,1 +1,7 @@
-{"apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v08.apk", "notes": "App ki suraksha sakht kar di hai — data phone me band (encrypt) rahega, update install se pehle hash aur sign ki jaanch hogi, aur kai chhote bug bhi fix hue hain.", "sha256": "536cfa8d9b77e99736d2feceeb15e541acc3d2cec36eddf315ac895601bb3b12", "versionCode": 8, "versionName": "0.8"}
+{
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v09.apk",
+  "notes": "Ab Blinkit, Instamart aur Zepto ke asli logo har jagah dikhenge — product list, live check, detail aur final hisaab me.",
+  "sha256": "9c4534159e080028653c509ee7f7acf4e28a31d793698f85de3b3b3533c36fbb",
+  "versionCode": 9,
+  "versionName": "0.9"
+}
