@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v18.apk",
-  "notes": "Google sign-in now opens inside the app with your phone's Google accounts, no browser. Email codes go to your real email. Profile shows one clear account state. The server-waking message no longer covers the screen. Google sign-in is in testing, so only approved test accounts can use it until it is published; email and password sign-in work for everyone.",
-  "sha256": "eb6d22503dee8617662baa11823c9c6a41398f5de42b1240d7b7030b03b0e273",
-  "versionCode": 18,
-  "versionName": "1.8"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v19.apk",
+  "notes": "App opens on the login screen. Continue with Google is the first button, inside the app. Once signed in you stay signed in. Crash fix: Google sign-in problems now show a clear message instead of closing the app. Profile shows one clear account state.",
+  "sha256": "dd1ba8438bbcee2a657175b8f50b8a4800a18099d9b42a9800d3167ce581bf58",
+  "versionCode": 19,
+  "versionName": "1.9"
 }
