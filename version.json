@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v20.apk",
-  "notes": "App opens on the login screen, Continue with Google first, inside the app. Crash fix: Google problems show a clear message, the app does not close. Connect is open only for your chosen stores. Bottom menu no longer covers content.",
-  "sha256": "c0b48abced4c5c96240327a6119dcf186087d8bd136a6921678beca0a2c4dc5d",
-  "versionCode": 20,
-  "versionName": "1.10"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v21.apk",
+  "notes": "Google sign-in crash fixed: the old in-app Google path that closed the app is removed. Google now opens safely and returns to the app. App opens on login, Google first button. Connect only for chosen stores.",
+  "sha256": "c15b46e2cc1dea743f359dce86528c18f443e1b6fe6311e8bf7898f3e4e4c8ca",
+  "versionCode": 21,
+  "versionName": "1.11"
 }
