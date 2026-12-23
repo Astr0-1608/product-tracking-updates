@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v11.apk",
-  "notes": "Live data is here \u2014 real Blinkit and Zepto prices for Kolkata 700001, checked 3 times a day. Instamart asks for login, so its prices are not shown yet. Logos fixed too.",
-  "sha256": "8b10816aac6b1383b2a1b82e57ed653818ace86df998f5ac75635aa67c6ef432",
-  "versionCode": 11,
-  "versionName": "1.1"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v12.apk",
+  "notes": "Ready to use \u2014 first-time setup with your brand, area, WhatsApp and email. Live prices for Kolkata 700001, other areas noted as requests until checks start there.",
+  "sha256": "42175ba6c149e6ba2bfa605e26e3cdec0081680a37ddd40bea6731ee75d6fd04",
+  "versionCode": 12,
+  "versionName": "1.2"
 }
