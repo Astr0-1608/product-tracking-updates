@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v22.apk",
-  "notes": "Simpler and cleaner: more space, clear next step on dashboard, login first with Google first button. Google crash fixed. Connect only for chosen stores.",
-  "sha256": "431e4c05d6e426b5baafbdcc38a3f330f39273bca0f02408166e74ca62ca6940",
-  "versionCode": 22,
-  "versionName": "1.12"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v23.apk",
+  "notes": "Splash screen: app icon first, then smooth into sign up or straight inside. Admin panel password login.",
+  "sha256": "1c6a2298262791913b01ee56d99fc3a3edb9b69df08184d01a9dc15b1b6e07aa",
+  "versionCode": 23,
+  "versionName": "1.13"
 }
