@@ -1,7 +1,7 @@
 {
   "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v15.apk",
   "notes": "Only Google sign-in (activation pending our side \u2014 app says so honestly), password sign up/sign in with Forgot password and show-password eye, LIVE badge removed, your list starts empty \u2014 only products you add are shown, agent live check with daily/monthly plan limits. Email codes are still test mode: no real email yet, test code shown in app.",
-  "sha256": "f86f993975f33e3539c600c2c86b724f6124902db949a4d96c265b09500fdad8",
+  "sha256": "89fe31eb59b5931f502bc790a8f405c4606b57b2725d3bb6d6f8e73349e51974",
   "versionCode": 15,
   "versionName": "1.5"
 }
