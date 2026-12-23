@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v10.apk",
-  "notes": "The full app is now in English \u2014 every screen, alert, report and setting.",
-  "sha256": "c9e697324e23bd488c8ce47ff9f7e13f81bcad5a5143fa72e280987fbbf2f0bd",
-  "versionCode": 10,
-  "versionName": "1.0"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v11.apk",
+  "notes": "Live data is here \u2014 real Blinkit and Zepto prices for Kolkata 700001, checked 3 times a day. Instamart asks for login, so its prices are not shown yet. Logos fixed too.",
+  "sha256": "8b10816aac6b1383b2a1b82e57ed653818ace86df998f5ac75635aa67c6ef432",
+  "versionCode": 11,
+  "versionName": "1.1"
 }
