@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v16.apk",
-  "notes": "Area and store limits by plan: Free 5 products, 1 area, 1 store; Starter Rs 4,999/month 10 products, 1 area, 3 stores; Growth/Pro suggested prices, 10 areas, all stores. 8 stores now: Blinkit, Instamart, Zepto, BigBasket, ApnaMart, Flipkart Minutes, JioMart, Amazon Fresh \u2014 checks run only on your chosen stores and areas. Google sign-in activation still pending our side (app says so honestly); email codes still test mode, no real email yet.",
-  "sha256": "3ff00d938172b8afbe61754a7f4b8ad532199ac98c71b27d6375459c5551514e",
-  "versionCode": 16,
-  "versionName": "1.6"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v17.apk",
+  "notes": "Free plan is now a 3-day trial: new account starts the trial, the app shows days left on dashboard, plans and profile. After 3 days new checks and live checks pause, old reports and records stay, and Starter (Rs 4,999/month) restarts checks. One trial per email. Google sign-in activation still pending our side; email codes still test mode.",
+  "sha256": "7d1c110092340ee1485ae9500259c20be486fcba339b8a25f3cc93c1fa27ffa0",
+  "versionCode": 17,
+  "versionName": "1.7"
 }
