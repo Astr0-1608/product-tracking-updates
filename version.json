@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v12.apk",
-  "notes": "Ready to use \u2014 first-time setup with your brand, area, WhatsApp and email. Live prices for Kolkata 700001, other areas noted as requests until checks start there.",
-  "sha256": "42175ba6c149e6ba2bfa605e26e3cdec0081680a37ddd40bea6731ee75d6fd04",
-  "versionCode": 12,
-  "versionName": "1.2"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v13.apk",
+  "notes": "Final complete pass \u2014 fixed cut-off layouts on every phone width, app-designed time picker, and Connect apps: sign in to Blinkit, Instamart and Zepto on their official sites with your own number. This app never sees your OTP.",
+  "sha256": "852cd56c53989545778a8bda94acc023b8ade5d12fa0a8006988d5d0a266f9ee",
+  "versionCode": 13,
+  "versionName": "1.3"
 }
