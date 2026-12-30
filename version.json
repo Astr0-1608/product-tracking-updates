@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v25.apk",
-  "notes": "Clean sign-in page. Clear message and Try again when email code cannot be sent.",
-  "sha256": "ca9a5e7157c0170b7f6e18e0fcf9de90f1be37d2883aad22ef0991b0d0dc91c8",
-  "versionCode": 25,
-  "versionName": "1.15"
+  "apkUrl": "https://raw.githubusercontent.com/Astr0-1608/product-tracking-updates/main/ProductTracking-v26.apk",
+  "notes": "Easy UI: Home, Products, Report, Profile. Add product by picking the exact store product.",
+  "sha256": "4d301b38a54d9b92a02b6571f5188121e6c3fd67f1400a4d188f887c3758d417",
+  "versionCode": 26,
+  "versionName": "1.16"
 }
