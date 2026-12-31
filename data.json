@@ -1,21 +1,21 @@
 {
  "apps": {
   "Blinkit": {
-   "note": "Header me \"Delivery in 8 minutes / Kolkata, West Bengal 700001, India\" set dikha, cards par 8 MINS; bina login 5/5 product ke daam mile, sab in stock",
+   "note": "Header me \"Delivery in 8 minutes / Kolkata, West Bengal 700001\" set dikha, cards par 8-9 MINS; bina login 5/5 product ke daam mile, sab in stock",
    "status": "ok"
   },
   "Instamart": {
-   "note": "Header me \"Kolkata, West Bengal 700001, India\" aur 0 Mins dikha; bina login 4/5 product ke daam dikhe (Amul 100 g SOLD OUT), Colgate MaxFresh par login wall aaya isliye uska daam nahi mila, card par delivery time nahi dikha",
+   "note": "Header me \"0 Mins / Delivery to Kolkata, West Bengal 700001, India\" dikha; bina login 4/5 product ke daam dikhe (Amul 100 g SOLD OUT), Surf Excel par login wall aaya isliye uska daam nahi mila, card par delivery time nahi dikha",
    "status": "ok"
   },
   "Zepto": {
-   "note": "Pehle HTTP ERROR 429 aaya, phir site khuli aur Kolkata 700001 location set kiya (header Ward 45, Kolkata, delivery 13 minutes); bina login 2/5 product ke daam mile, Amul aur Britannia Good Day par login wall, Colgate MaxFresh 150 g search me not found",
-   "status": "ok"
+   "note": "Site khuli hi nahi — pehle load aur ek retry dono par HTTP ERROR 429 aaya, location set nahi ho paya; kisi product ka daam nahi mila",
+   "status": "blocked"
   }
  },
  "area": "Kolkata 700001",
- "checkLabel": "Morning check",
- "checkedAt": "2026-12-31T09:13:55+05:30",
+ "checkLabel": "Afternoon check",
+ "checkedAt": "2026-12-31T13:09:54+05:30",
  "checks": [
   {
    "appsWithData": [
@@ -918,6 +918,44 @@
      "inStock": true
     }
    }
+  },
+  {
+   "appsWithData": [
+    "Blinkit",
+    "Instamart"
+   ],
+   "area": "Kolkata 700001",
+   "checkedAt": "2026-12-31T13:09:54+05:30",
+   "label": "Afternoon",
+   "note": "Afternoon check. Blinkit 5/5 sab in stock bina login dikhe (delivery 8-9 minutes). Instamart 4/5 bina login dikhe — Amul 100 g SOLD OUT, Surf Excel par login wall, Colgate MaxFresh Spicy Fresh 150 g ₹137 (Blinkit ₹143 se sasta), Good Day Butter Cookies sirf 526 g ₹85 dikha. Zepto HTTP ERROR 429 se blocked raha, ek retry ke baad bhi nahi khula, isliye Zepto ke daam nahi mile. Tata Salt Blinkit ₹31 / Instamart ₹32, Amul 100 g sirf Blinkit par in stock ₹66.",
+   "productsChecked": 5,
+   "snapshot": {
+    "1": {
+     "cheapestApp": "Blinkit",
+     "cheapestPrice": 31,
+     "inStock": true
+    },
+    "2": {
+     "cheapestApp": "Blinkit",
+     "cheapestPrice": 66,
+     "inStock": true
+    },
+    "3": {
+     "cheapestApp": "Blinkit",
+     "cheapestPrice": 150,
+     "inStock": true
+    },
+    "4": {
+     "cheapestApp": "Instamart",
+     "cheapestPrice": 137,
+     "inStock": true
+    },
+    "5": {
+     "cheapestApp": null,
+     "cheapestPrice": null,
+     "inStock": true
+    }
+   }
   }
  ],
  "products": [
@@ -931,32 +969,32 @@
      "deliveryMins": 8,
      "inStock": true,
      "mrp": 34,
-     "note": "1 kg pack; card delivery 8 MINS; Tata Salt Lite 1 kg ₹60 bhi dikha",
+     "note": "1 kg pack; card delivery 8 MINS; Tata Salt Lite 1 kg ₹60, Himalayan Rock Salt 1 kg ₹93 (MRP ₹120), Superlite 1 kg ₹75 (MRP ₹80) aur Tata Salt Plus ₹35 bhi dikhe",
      "price": 31,
      "status": "ok",
-     "title": "Tata Salt"
+     "title": "Tata Salt Vacuum® Evaporated Iodised (Nuun)"
     },
     "Instamart": {
      "deliveryMins": null,
      "inStock": true,
      "mrp": 34,
-     "note": "1 kg pack; card par delivery time nahi dikha (header 0 Mins)",
+     "note": "1 kg pack; card par delivery time nahi dikha (header 0 Mins); Tata Salt Lite ₹50, Tata Salt Plus ₹34 aur Himalayan Rock Salt ₹95 bhi dikhe (un cards par pack nahi dikha)",
      "price": 32,
      "status": "ok",
-     "title": "Tata Salt Iodised Salt"
+     "title": "Tata Salt"
     },
     "Zepto": {
      "deliveryMins": null,
-     "inStock": true,
-     "mrp": 34,
-     "note": "1 kg pack; card par delivery time nahi dikha (header 13 minutes); Tata Salt Lite 1 kg ₹60 aur Himalayan Rock Salt 1 kg ₹61 (MRP ₹65) bhi dikhe",
-     "price": 31,
-     "status": "ok",
-     "title": "Tata Salt"
+     "inStock": null,
+     "mrp": null,
+     "note": "Site blocked — HTTP ERROR 429 aaya, ek retry ke baad bhi nahi khula; bina data ke daam nahi likha",
+     "price": null,
+     "status": "blocked",
+     "title": null
     }
    },
    "pack": "1 kg",
-   "variantNote": "Teeno par 1 kg pack mila — Blinkit ₹31 (MRP ₹34), Instamart ₹32 (MRP ₹34), Zepto ₹31 (MRP ₹34); Blinkit aur Zepto barabar saste."
+   "variantNote": "Blinkit aur Instamart dono par 1 kg pack mila — Blinkit ₹31 (MRP ₹34), Instamart ₹32 (MRP ₹34); Blinkit sasta. Zepto HTTP ERROR 429 se blocked, daam nahi mila."
   },
   {
    "comparable": true,
@@ -977,7 +1015,7 @@
      "deliveryMins": null,
      "inStock": false,
      "mrp": null,
-     "note": "100 g pack SOLD OUT; MRP aur card delivery time site par nahi dikha; 500 g ₹325 bhi sold out, Garlic Butter 100 g ₹80 in stock dikha",
+     "note": "100 g pack SOLD OUT; MRP aur card delivery time site par nahi dikha; 500 g ₹325 bhi sold out, Garlic & Herbs Butter ₹61 in stock dikha",
      "price": 66,
      "status": "ok",
      "title": "Amul Pasteurised Butter"
@@ -986,17 +1024,17 @@
      "deliveryMins": null,
      "inStock": null,
      "mrp": null,
-     "note": "Login required, data not available; Amul search par login wall aaya, bina login daam nahi dikha",
+     "note": "Site blocked — HTTP ERROR 429 aaya, ek retry ke baad bhi nahi khula; bina data ke daam nahi likha",
      "price": null,
-     "status": "login_required",
+     "status": "blocked",
      "title": null
     }
    },
    "pack": "100 g",
-   "variantNote": "Blinkit par 100 g pack ₹66 in stock (MRP nahi dikha), Instamart par wahi pack ₹66 SOLD OUT; Zepto par login wall ki wajah se daam nahi mila."
+   "variantNote": "Blinkit par 100 g pack ₹66 in stock (MRP nahi dikha), Instamart par wahi pack ₹66 SOLD OUT; Zepto blocked (HTTP ERROR 429), daam nahi mila."
   },
   {
-   "comparable": false,
+   "comparable": true,
    "icon": "detergent",
    "id": 3,
    "name": "Surf Excel",
@@ -1005,32 +1043,32 @@
      "deliveryMins": 8,
      "inStock": true,
      "mrp": null,
-     "note": "Easy Wash 1 kg pack; MRP site par nahi dikha; Quick Wash 500 g ₹125 aur Easy Wash 1.5 kg ₹245 (MRP ₹250) bhi dikhe",
+     "note": "Easy Wash 1 kg pack; MRP site par nahi dikha; Quick Wash 500 g ₹125, Easy Wash 1.5 kg ₹245 (MRP ₹250) aur Matic Top Load 1 kg ₹159 bhi dikhe",
      "price": 150,
      "status": "ok",
      "title": "Surf Excel Easy Wash Detergent Powder"
     },
     "Instamart": {
      "deliveryMins": null,
-     "inStock": true,
+     "inStock": null,
      "mrp": null,
-     "note": "Easy Wash 970 g pack (exact 1 kg nahi dikha); MRP aur card delivery time site par nahi dikha; Quick Wash 480 g ₹125 bhi dikha",
-     "price": 150,
-     "status": "ok",
-     "title": "Surf Excel Easy Wash Detergent Powder"
+     "note": "Login required, data not available; Surf Excel search par dono koshish me login wall aaya, bina login daam nahi dikha",
+     "price": null,
+     "status": "login_required",
+     "title": null
     },
     "Zepto": {
      "deliveryMins": null,
-     "inStock": true,
+     "inStock": null,
      "mrp": null,
-     "note": "Easy Wash 1 kg pack; MRP site par nahi dikha, card delivery time nahi dikha (header 13 minutes); Quick Wash 970 g ₹245, Quick Wash 480 g ₹125 aur Easy Wash 500 g ₹88 bhi dikhe",
-     "price": 150,
-     "status": "ok",
-     "title": "Surf Excel Easy Wash Detergent Powder"
+     "note": "Site blocked — HTTP ERROR 429 aaya, ek retry ke baad bhi nahi khula; bina data ke daam nahi likha",
+     "price": null,
+     "status": "blocked",
+     "title": null
     }
    },
    "pack": "1 kg",
-   "variantNote": "Blinkit aur Zepto par Easy Wash 1 kg ₹150, Instamart par Easy Wash sirf 970 g ₹150 (exact 1 kg nahi) — pack alag hai isliye prices compare nahi kiye."
+   "variantNote": "Sirf Blinkit par Easy Wash 1 kg ₹150 mila (MRP nahi dikha); Instamart par login wall aur Zepto blocked (HTTP ERROR 429), isliye dusre daam nahi mile."
   },
   {
    "comparable": true,
@@ -1039,47 +1077,47 @@
    "name": "Colgate MaxFresh",
    "offers": {
     "Blinkit": {
-     "deliveryMins": 8,
+     "deliveryMins": 9,
      "inStock": true,
      "mrp": 150,
-     "note": "Spicy Fresh 150 g; Peppermint Ice 150 g ₹153 (MRP ₹170) aur Spicy Fresh 80 g ₹87 (MRP ₹90) bhi dikhe",
+     "note": "Spicy Fresh 150 g; card delivery 9 MINS; Peppermint Ice 150 g ₹153 (MRP ₹170) bhi dikha",
      "price": 143,
      "status": "ok",
-     "title": "Colgate MaxFresh Spicy Fresh Gel Toothpaste"
+     "title": "Colgate MaxFresh Spicy Fresh Toothpaste"
     },
     "Instamart": {
      "deliveryMins": null,
-     "inStock": null,
+     "inStock": true,
      "mrp": null,
-     "note": "Login required, data not available; Colgate MaxFresh search par har koshish me login wall aaya, bina login daam nahi dikha",
-     "price": null,
-     "status": "login_required",
-     "title": null
+     "note": "Spicy Fresh 150 g; MRP card par nahi dikha, delivery time bhi nahi dikha; Peppermint Ice 150 g ₹144 bhi dikha (MRP nahi dikha)",
+     "price": 137,
+     "status": "ok",
+     "title": "Colgate MaxFresh Spicy Fresh Toothpaste"
     },
     "Zepto": {
      "deliveryMins": null,
      "inStock": null,
      "mrp": null,
-     "note": "Colgate MaxFresh 150 g exact search me \"No products found\" aaya; badi search par login wall aa gaya isliye variant daam verify nahi hue",
+     "note": "Site blocked — HTTP ERROR 429 aaya, ek retry ke baad bhi nahi khula; bina data ke daam nahi likha",
      "price": null,
-     "status": "not_found",
+     "status": "blocked",
      "title": null
     }
    },
    "pack": "150 g",
-   "variantNote": "Sirf Blinkit par Spicy Fresh 150 g mila — ₹143 (MRP ₹150); Instamart par login wall aur Zepto par exact pack not found, isliye dusre daam nahi mile. Peppermint Ice 150 g Blinkit par ₹153 (MRP ₹170)."
+   "variantNote": "Dono par Spicy Fresh 150 g mila — Instamart ₹137 (MRP nahi dikha), Blinkit ₹143 (MRP ₹150); Instamart sasta. Zepto blocked (HTTP ERROR 429)."
   },
   {
-   "comparable": true,
+   "comparable": false,
    "icon": "cookie",
    "id": 5,
    "name": "Britannia Good Day",
    "offers": {
     "Blinkit": {
-     "deliveryMins": 8,
+     "deliveryMins": 9,
      "inStock": true,
      "mrp": 40,
-     "note": "Butter Cookies 248 g; Cashew 200 g ₹40, Butter Jeera 487.5 g ₹101 (MRP ₹200), Fruit & Nut 487.5 g ₹101 (MRP ₹200), Butter Biscuit Family Pack 526 g ₹65 (MRP ₹110) aur Cashew Family Pack 526.1 g ₹82 (MRP ₹130) bhi dikhe",
+     "note": "Butter Cookies 248 g; card delivery 9 MINS; Cashew 200 g ₹40, Cashew 827 g ₹137 (MRP ₹275), Butter Biscuit Family Pack 526 g ₹65 (MRP ₹110) aur Chocochip 111 g ₹26 (MRP ₹30) bhi dikhe",
      "price": 29,
      "status": "ok",
      "title": "Britannia Good Day Butter Cookies"
@@ -1087,9 +1125,9 @@
     "Instamart": {
      "deliveryMins": null,
      "inStock": true,
-     "mrp": 40,
-     "note": "Butter Cookies 248 g; card delivery time nahi dikha; Cashew 200 g ₹35 (MRP ₹40), Butter Jeera 487.5 g ₹101 (MRP ₹200), Fruit & Nut 487.5 g ₹101 (MRP ₹200), Butter Biscuit Family Pack 526 g ₹65 (MRP ₹110) aur Cashew Family Pack 526.1 g ₹82 (MRP ₹130) bhi dikhe",
-     "price": 29,
+     "mrp": 110,
+     "note": "Butter Cookies 526 g pack dikha (248 g wala nahi); card delivery time nahi dikha; Cashew Cookies ₹20 / ₹94, Butter Jeera Cookies ₹100 aur Chunkies Chocochip ₹47 bhi dikhe (unke pack card par nahi dikhe)",
+     "price": 85,
      "status": "ok",
      "title": "Britannia Good Day Butter Cookies"
     },
@@ -1097,14 +1135,14 @@
      "deliveryMins": null,
      "inStock": null,
      "mrp": null,
-     "note": "Login required, data not available; Britannia Good Day search par login wall aaya, bina login daam nahi dikha",
+     "note": "Site blocked — HTTP ERROR 429 aaya, ek retry ke baad bhi nahi khula; bina data ke daam nahi likha",
      "price": null,
-     "status": "login_required",
+     "status": "blocked",
      "title": null
     }
    },
    "pack": "Cookies",
-   "variantNote": "Blinkit aur Instamart dono par Butter Cookies 248 g ₹29 (MRP ₹40) barabar mila; Zepto par login wall ki wajah se daam nahi mila. Dono par Butter Biscuit Family Pack 526 g ₹65 (MRP ₹110) bhi dikha."
+   "variantNote": "Pack alag hai — Blinkit par Butter Cookies 248 g ₹29 (MRP ₹40), Instamart par Butter Cookies 526 g ₹85 (MRP ₹110); pack alag isliye prices compare nahi kiye. Zepto blocked (HTTP ERROR 429)."
   }
  ],
  "source": "Live website check on Blinkit, Instamart and Zepto for Kolkata 700001. Prices are exactly as shown on the sites at check time. Anything a site did not show is left null, never guessed.",
